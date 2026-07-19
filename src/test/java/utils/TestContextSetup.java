@@ -2,6 +2,7 @@ package utils;
 
 import java.io.IOException;
 
+import org.json.simple.JSONObject;
 import org.openqa.selenium.WebDriver;
 
 import pageObjects.PageObjectManager;
@@ -12,6 +13,8 @@ public class TestContextSetup {
 	public PageObjectManager pageObjectManager;
 	public TestBase testBase;
 	public GenericUtils genericUtils;
+	// ADD THIS
+    public JSONObject testData;
 	
 	public TestContextSetup() throws IOException {
 		testBase=new TestBase();

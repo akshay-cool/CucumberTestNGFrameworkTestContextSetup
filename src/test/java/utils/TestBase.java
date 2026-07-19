@@ -20,7 +20,7 @@ public class TestBase {
 		Properties prop=new Properties();
 		prop.load(fis);
 		
-		String url=prop.getProperty("QAUrl");
+		String url=prop.getProperty("QARahulShetty");
 		if(driver==null) {
 			if(prop.getProperty("browser").equalsIgnoreCase("Chrome")) {
 				

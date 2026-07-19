@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/3/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/2/0</td>
 </tr><tr>
-<td>Started on:</td><td>Mon May 04 08:31:41 IST 2026</td>
+<td>Started on:</td><td>Sun May 24 22:13:59 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>41 seconds (41644 ms)</td>
+<tr><td>Total time:</td><td>2 seconds (2425 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,89 +76,65 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='cucumberOptions.FailedTestRunner.runScenario()'><b>runScenario</b><br>Test class: cucumberOptions.FailedTestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search Experience for product search in both home and offers page", "Place the order for products"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //button[@class=&apos;promoBtn&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;promoBtn&apos;]&quot;}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
-System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.3.1&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /var/folders/dx/lq1bpnbd08b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64479}, goog:processID: 4139, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64479/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7016df1701fca7b3682c9b684917881e
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
-	at pageObjects.CheckoutPage.verifyPromoButton(CheckoutPage.java:40)
-	at stepDefinitions.CheckoutPageStepDefinition.validate_user_has_ability_to_enter_promo_code_and_place_the_order(CheckoutPageStepDefinition.java:47)
-	at ✽.validate user has ability to enter promo code and place the order(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/Checkout.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1079313296", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1079313296'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //button[@class=&apos;promoBtn&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;promoBtn&apos;]&quot;}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
-System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.3.1&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /var/folders/dx/lq1bpnbd08b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64479}, goog:processID: 4139, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64479/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 7016df1701fca7b3682c9b684917881e
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
-	at pageObjects.CheckoutPage.verifyPromoButton(CheckoutPage.java:40)
-	at stepDefinitions.CheckoutPageStepDefinition.validate_user_has_ability_to_enter_promo_code_and_place_the_order(CheckoutPageStepDefinition.java:47)
-	at ✽.validate user has ability to enter promo code and place the order(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/Checkout.feature:8)
-</pre></div></td>
-<td>41</td>
-<td>cucumberOptions.FailedTestRunner@587e5365</td></tr>
-<tr>
-<td title='cucumberOptions.FailedTestRunner.runScenario()'><b>runScenario</b><br>Test class: cucumberOptions.FailedTestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search Experience for product search in both home and offers page", "Search and place the order for products"</td>
-<td><div><pre>java.lang.AssertionError: expected [Beetroot] but found [No data]
+<td title='cucumberOptions.TestNGTestRunner.runScenario()'><b>runScenario</b><br>Test class: cucumberOptions.TestNGTestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify user is able to submit form", "Enter detaiils and subit form"</td>
+<td><div><pre>java.lang.AssertionError: expected [ The Form has been submitted successfully!.
+                  ] but found [×
+Success! The Form has been submitted successfully!.]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 	at org.testng.Assert.assertEquals(Assert.java:132)
 	at org.testng.Assert.assertEquals(Assert.java:656)
 	at org.testng.Assert.assertEquals(Assert.java:666)
-	at stepDefinitions.OffersPageStepDefinition.validate_product_name_in_offers_page_matches_with_landing_page(OffersPageStepDefinition.java:55)
-	at ✽.validate product name in offers page matches with Landing Page(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/searchProduct.feature:7)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1056696093", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1056696093'><pre>java.lang.AssertionError: expected [Beetroot] but found [No data]
+	at pageObjects.EnterDetailsPage.checkMessage(EnterDetailsPage.java:48)
+	at stepDefinitions.EnterDetailsStepDefinitions.the_form_get_submitted_successfully_displayed(EnterDetailsStepDefinitions.java:61)
+	at ✽.the form get submitted successfully displayed.(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/enterdetails.feature:7)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1454508838", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1454508838'><pre>java.lang.AssertionError: expected [ The Form has been submitted successfully!.
+                  ] but found [×
+Success! The Form has been submitted successfully!.]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
 	at org.testng.Assert.assertEquals(Assert.java:132)
 	at org.testng.Assert.assertEquals(Assert.java:656)
 	at org.testng.Assert.assertEquals(Assert.java:666)
-	at stepDefinitions.OffersPageStepDefinition.validate_product_name_in_offers_page_matches_with_landing_page(OffersPageStepDefinition.java:55)
-	at ✽.validate product name in offers page matches with Landing Page(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/searchProduct.feature:7)
+	at pageObjects.EnterDetailsPage.checkMessage(EnterDetailsPage.java:48)
+	at stepDefinitions.EnterDetailsStepDefinitions.the_form_get_submitted_successfully_displayed(EnterDetailsStepDefinitions.java:61)
+	at ✽.the form get submitted successfully displayed.(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/enterdetails.feature:7)
 </pre></div></td>
-<td>6</td>
-<td>cucumberOptions.FailedTestRunner@587e5365</td></tr>
+<td>1</td>
+<td>cucumberOptions.TestNGTestRunner@c0c2f8d</td></tr>
 <tr>
-<td title='cucumberOptions.FailedTestRunner.runScenario()'><b>runScenario</b><br>Test class: cucumberOptions.FailedTestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search Experience for product search in both home and offers page", "Place the order for products"</td>
-<td><div><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //button[@class=&apos;promoBtn&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;promoBtn&apos;]&quot;}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
-System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.3.1&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /var/folders/dx/lq1bpnbd08b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64477}, goog:processID: 4140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64477/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 347e5c272a1c29d988d2194e3fb1fc99
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
-	at pageObjects.CheckoutPage.verifyPromoButton(CheckoutPage.java:40)
-	at stepDefinitions.CheckoutPageStepDefinition.validate_user_has_ability_to_enter_promo_code_and_place_the_order(CheckoutPageStepDefinition.java:47)
-	at ✽.validate user has ability to enter promo code and place the order(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/Checkout.feature:8)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1819520011", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1819520011'><pre>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.xpath: //button[@class=&apos;promoBtn&apos;], but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;promoBtn&apos;]&quot;}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: &apos;4.41.0&apos;, revision: &apos;9fc754f&apos;
-System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;26.3.1&apos;, java.version: &apos;21.0.8&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: /var/folders/dx/lq1bpnbd08b...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64477}, goog:processID: 4140, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:64477/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 347e5c272a1c29d988d2194e3fb1fc99
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:233)
-	at pageObjects.CheckoutPage.verifyPromoButton(CheckoutPage.java:40)
-	at stepDefinitions.CheckoutPageStepDefinition.validate_user_has_ability_to_enter_promo_code_and_place_the_order(CheckoutPageStepDefinition.java:47)
-	at ✽.validate user has ability to enter promo code and place the order(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/Checkout.feature:8)
+<td title='cucumberOptions.TestNGTestRunner.runScenario()'><b>runScenario</b><br>Test class: cucumberOptions.TestNGTestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify user is able to submit form", "Enter detaiils and subit form"</td>
+<td><div><pre>java.lang.AssertionError: expected [ The Form has been submitted successfully!.
+                  ] but found [×
+Success! The Form has been submitted successfully!.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at pageObjects.EnterDetailsPage.checkMessage(EnterDetailsPage.java:48)
+	at stepDefinitions.EnterDetailsStepDefinitions.the_form_get_submitted_successfully_displayed(EnterDetailsStepDefinitions.java:61)
+	at ✽.the form get submitted successfully displayed.(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/enterdetails.feature:7)
+</pre></div><a href='#' onClick='toggleBox("stack-trace490054368", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace490054368'><pre>java.lang.AssertionError: expected [ The Form has been submitted successfully!.
+                  ] but found [×
+Success! The Form has been submitted successfully!.]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:656)
+	at org.testng.Assert.assertEquals(Assert.java:666)
+	at pageObjects.EnterDetailsPage.checkMessage(EnterDetailsPage.java:48)
+	at stepDefinitions.EnterDetailsStepDefinitions.the_form_get_submitted_successfully_displayed(EnterDetailsStepDefinitions.java:61)
+	at ✽.the form get submitted successfully displayed.(file:///Users/akshaykulkarni/eclipse-workspace/CucumberFramework/src/test/java/features/enterdetails.feature:7)
 </pre></div></td>
-<td>41</td>
-<td>cucumberOptions.FailedTestRunner@587e5365</td></tr>
+<td>2</td>
+<td>cucumberOptions.TestNGTestRunner@c0c2f8d</td></tr>
 </table><p>
 </body>
 </html>

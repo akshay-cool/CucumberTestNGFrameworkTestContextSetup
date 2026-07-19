@@ -9,6 +9,7 @@ public class PageObjectManager {
 	public OffersPage offersPage;
 	public WebDriver driver;
 	public CheckoutPage checkoutPage;
+	public EnterDetailsPage enterDetailsPage;
 	
 	public PageObjectManager(WebDriver driver) {
 		this.driver=driver;
@@ -27,5 +28,11 @@ public class PageObjectManager {
 	public CheckoutPage getCheckoutPage() {
 		checkoutPage=new CheckoutPage(driver);
 		return checkoutPage;
+	}
+	
+	public EnterDetailsPage getEnterDetailsPage() {
+		enterDetailsPage=new EnterDetailsPage(driver);
+		return enterDetailsPage;
+		
 	}
 }

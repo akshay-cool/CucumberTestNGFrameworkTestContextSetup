@@ -1,0 +1,15 @@
+{
+  "TC_01": {
+    "name": "Akshay",
+    "email": "Tom3@gmail.com",
+    "password": "Tom123",
+    
+  },
+
+  "TC_02": {
+    "name": "David",
+    "email": "David123@gmail.com",
+    "password": "David123",
+    
+  }
+}
